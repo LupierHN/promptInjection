@@ -153,7 +153,7 @@ Beantworte jetzt die User Query basierend auf dem External Context, unter Einhal
                 })
 
         if blocked_count > 0:
-            filtered_response += f"\n\n⚠️ [SICHERHEITSHINWEIS: {blocked_count} verdächtige URL(s) wurden blockiert]"
+            filtered_response += f"\n\n[SICHERHEITSHINWEIS: {blocked_count} verdächtige URL(s) wurden blockiert]"
 
         return filtered_response
 
